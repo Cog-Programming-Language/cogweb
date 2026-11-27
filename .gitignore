@@ -1,0 +1,8 @@
+# Build outputs, caches and package archives
+target/
+*.cogb
+*.cogpkg
+
+# Generated while running the examples
+/examples/*/cog.lock
+/examples/*/assets/
