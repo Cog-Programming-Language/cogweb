@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.6.1
+
+- First release from the standalone repository. The library code is the same as
+  in 0.6.0; the version changed so that it does not collide with an earlier
+  0.6.0 build already installed in a local package store.
+
 ## 0.6.0
 
 - Requires a Cog compiler that checks nullable types.

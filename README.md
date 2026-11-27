@@ -18,7 +18,7 @@ builds that report the same version string may not work.
 ## Install
 
 ```sh
-cog install --git Cog-Programming-Language/cogweb --rev v0.6.0
+cog install --git Cog-Programming-Language/cogweb --rev v0.6.1
 ```
 
 Or, from a local checkout of this repository:
@@ -27,7 +27,7 @@ Or, from a local checkout of this repository:
 cog install --path .
 ```
 
-Installed releases are immutable: if a different build of `cogweb` 0.6.0 is
+Installed releases are immutable: if a different build of `cogweb` 0.6.1 is
 already in your store (`~/.cog`, or `$COG_HOME`), installation is rejected.
 
 ## Quick start
@@ -41,7 +41,7 @@ cog init hello-cogweb
 Add the installed library to `hello-cogweb/dependencies.kdl`:
 
 ```kdl
-cogweb package="cogweb" version="0.6.0"
+cogweb package="cogweb" version="0.6.1"
 ```
 
 Replace `hello-cogweb/src/main.cog` with:
